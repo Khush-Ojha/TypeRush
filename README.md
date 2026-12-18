@@ -4,16 +4,18 @@ A terminal typing game I'm building to learn Rust. The first version gives you o
 
 ## Play a round
 
-With [Rust and Cargo](https://rustup.rs/) installed, run these commands from the project folder.
+With [Rust and Cargo](https://rustup.rs/) installed, run this command from the project folder.
 
 ```sh
 cargo run
 ```
 
-Type the sentence as shown, then press Enter.
+Enter your name or press Enter to play as Guest. Then type the sentence as shown and press Enter.
 
 ```text
-Welcome to TypeRush!
+Enter your name:
+Sam
+Welcome to TypeRush, Sam!
 Type this sentence and press Enter:
 Rust makes programming fun.
 Rust makes programming fun.

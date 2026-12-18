@@ -1,8 +1,14 @@
 use std::io;
 
 fn main() -> io::Result<()> {
+    println!("Enter your name:");
+    let mut name = String::new();
+    io::stdin().read_line(&mut name)?;
+    let name = name.trim();
+    let player = if name.is_empty() { "Guest" } else { name };
+    println!("Welcome to TypeRush, {player}!");
+
     let prompt = "Rust makes programming fun.";
-    println!("Welcome to TypeRush!");
     println!("Type this sentence and press Enter:");
     println!("{prompt}");
 
